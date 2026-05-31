@@ -1,0 +1,133 @@
+body {
+    margin: 2% 6%;
+    background-color: #0b032d;
+    font-family: "Inter", sans-serif;
+    /* Text boxes */
+/* Text content boxes */
+.textbox1 {
+    padding: 10px;
+    border-radius: 8px;
+}
+.textbox1{
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #0b032d;}
+    color:#ffb97f;
+/* Heading boxes */
+
+.heading1 {
+    color:  #0b032d;
+    background-color: #e07372;
+    padding: 10px;
+    border-radius: 8px;
+    display: inline-block;
+    text-align:left;
+    vertical-align: top;
+} 
+p, li, td {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+#about {
+    background-color: #ffb97f;
+    padding: 20px;
+    width: 100%;
+    border-radius: 8px;
+    display:incline-block;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    color:#ffb97f;
+}
+table {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 80%;
+}
+.profile-img {
+    width: 40%;
+    text-align: center;
+    vertical-align: top
+    padding: 10px;
+    margin-right: 10px;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background-color: #ffb97f;
+
+    padding: 15px;
+
+    text-align: center;
+
+    border-radius: 10px;
+}
+
+.navbar a {
+    color: #0b032d;
+
+    text-decoration: none;
+
+    margin: 0 20px;
+
+    font-weight: bold;
+
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    color: #000000;
+    text-decoration: underline;
+}
+
+#about,
+#experience,
+#education,
+#languages,
+#contact {
+    scroll-margin-top: 80px; 
+} 
+img {
+    max-width: 100%;
+    height: auto;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+li,
+td,
+th,
+a {
+    color: #0d0535;
+}
+a {
+    color: #ce8847;
+}
+.textbox2 {
+    background-color: #ffb97f;
+    padding: 20px;
+    width: auto;
+    border-radius: 8px;
+    display:incline-box;
+}
+
+.merriweather {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+} 
+.seperate {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color:#ffb97f}
+}
